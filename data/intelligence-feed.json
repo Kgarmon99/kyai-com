@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T16:54:32.491Z",
+  "updatedAt": "2026-12-27T17:25:50.917Z",
   "generatedBy": "KYAI intelligence automation",
   "summary": {
     "totalItems": 100,
-    "newsItems": 72,
-    "researchItems": 18,
+    "newsItems": 73,
+    "researchItems": 17,
     "curatedItems": 10,
-    "gdeltItems": 3,
-    "openAlexItems": 53,
+    "gdeltItems": 2,
+    "openAlexItems": 50,
     "rssItems": 234
   },
   "items": [
@@ -141,6 +141,51 @@
       "publishedAt": "2026-07-27T12:00:00.000Z",
       "kind": "curated",
       "lane": "Events and workshops"
+    },
+    {
+      "id": "kyai-53d2r2",
+      "category": "research",
+      "region": "Western Kentucky",
+      "title": "Hilltoppers Host Bethel (Tenn.) to Close Nonconference Play - Western Kentucky University Athletics",
+      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPd2JHYzFheUpLUG1sMTFxU2dmRDJMbEtsQzRqdW95Y215OGQ2QXNRd2tEYnZ6Sl9NbHBXWDRqNkZOZUYwa1UzNXhzVU5YMDR1MnNoSmZBUWU1WDkwVFVLZGVKTnU4Y2o2Rnd0dVVqZndtT2t6cmxvU0YyRG1mNnMxSmQ3ekRxeEhFalJWRkY5SUhQamwxeURjQlZ1aVVMc0hEdDZtcGZtTVg5YWJoWDln?oc=5\" target=\"_blank\"&gt;Hilltoppers Host Bethel (Tenn.) to Close Nonconference Play&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Western Kentucky University Athletics&lt;/font&gt;",
+      "source": "Google News - Bowling Green tech",
+      "sourceUrl": "https://news.google.com/rss/search?q=%22Bowling+Green%22+Kentucky+(tech+OR+AI+OR+%22data+center%22+OR+startup+OR+WKU)&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd2JHYzFheUpLUG1sMTFxU2dmRDJMbEtsQzRqdW95Y215OGQ2QXNRd2tEYnZ6Sl9NbHBXWDRqNkZOZUYwa1UzNXhzVU5YMDR1MnNoSmZBUWU1WDkwVFVLZGVKTnU4Y2o2Rnd0dVVqZndtT2t6cmxvU0YyRG1mNnMxSmQ3ekRxeEhFalJWRkY5SUhQamwxeURjQlZ1aVVMc0hEdDZtcGZtTVg5YWJoWDln?oc=5",
+      "publishedAt": "2026-12-27T16:00:53.000Z",
+      "lane": "Google News - Bowling Green tech",
+      "kind": "news",
+      "reviewStatus": "Automated RSS match",
+      "confidence": "needs review"
+    },
+    {
+      "id": "kyai-hvt5o4",
+      "category": "industry",
+      "region": "Kentucky",
+      "title": "Anthropic pays up to $295,000 for data center community managers - MLQ.ai",
+      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFZ3Zm14REUwZlFXLW13MndzRkF1alJ4M1h5c3ZOTlliSzlYNHZlZjRpU256d1AtMEdsSnRYSjlQZDVaQXhna29Na0JQU0ZUbE9iVjFYbDROdGV1OXV6eVhmNWZ1aHpVNGlOQ1Rtb3lBSmM4M0VjT2xJeDJqTFlIcndGOEVUN1dyVWtr?oc=5\" target=\"_blank\"&gt;Anthropic pays up to $295,000 for data center community managers&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;MLQ.ai&lt;/font&gt;",
+      "source": "Google News - KY data centers",
+      "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(%22data+center%22+OR+hyperscale+OR+Anthropic)+AI&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeFZ3Zm14REUwZlFXLW13MndzRkF1alJ4M1h5c3ZOTlliSzlYNHZlZjRpU256d1AtMEdsSnRYSjlQZDVaQXhna29Na0JQU0ZUbE9iVjFYbDROdGV1OXV6eVhmNWZ1aHpVNGlOQ1Rtb3lBSmM4M0VjT2xJeDJqTFlIcndGOEVUN1dyVWtr?oc=5",
+      "publishedAt": "2026-12-27T05:04:55.000Z",
+      "lane": "Google News - KY data centers",
+      "kind": "news",
+      "reviewStatus": "Automated RSS match",
+      "confidence": "medium"
+    },
+    {
+      "id": "kyai-ow3ier",
+      "category": "news",
+      "region": "Lexington",
+      "title": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide",
+      "body": "Meta's AI-powered smart glasses have been banned in the Netherlands after a court warned the devices could lead to widespread privacy violations. Meta plans to appeal.",
+      "source": "LEX18 News",
+      "sourceUrl": "https://www.lex18.com/news.rss",
+      "url": "https://www.lex18.com/science-and-tech/artificial-intelligence/dutch-court-bans-meta-smart-glasses-as-privacy-concerns-grow-worldwide",
+      "publishedAt": "2026-12-26T20:21:46.000Z",
+      "lane": "LEX18 News",
+      "kind": "news",
+      "reviewStatus": "Automated RSS match",
+      "confidence": "medium"
     },
     {
       "id": "kyai-u76sdn",
@@ -420,21 +465,6 @@
       "confidence": "medium"
     },
     {
-      "id": "kyai-gpvwu7",
-      "category": "industry",
-      "region": "Eastern Kentucky",
-      "title": "Commentary: What Eastern Kentucky solar farms can teach communities facing data center proposals - Yahoo",
-      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1B0M3N0YnhrWFc4MnRqTnd3R1EzeVo5cHRyekVrR0E0c055Mi1lSHRCUTU3eFJJdjI4clVrUUg1d3RGbmdJd2dRVHpIM3RNRDlJLVRhRU5aR0RLSDdITEh5YTFvUkRQSXA4MDZOelZFTmVkRUV2NFBHLWJWUi05bjl3ZUc2bDg5aFRwb1doWGYyZDNxNmlxag?oc=5\" target=\"_blank\"&gt;Commentary: What Eastern Kentucky solar farms can teach communities facing data center proposals&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Yahoo&lt;/font&gt;",
-      "source": "Google News - Kentucky AI",
-      "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22data+center%22)&hl=en-US&gl=US&ceid=US:en",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY1B0M3N0YnhrWFc4MnRqTnd3R1EzeVo5cHRyekVrR0E0c055Mi1lSHRCUTU3eFJJdjI4clVrUUg1d3RGbmdJd2dRVHpIM3RNRDlJLVRhRU5aR0RLSDdITEh5YTFvUkRQSXA4MDZOelZFTmVkRUV2NFBHLWJWUi05bjl3ZUc2bDg5aFRwb1doWGYyZDNxNmlxag?oc=5",
-      "publishedAt": "2026-12-21T10:30:38.000Z",
-      "lane": "Google News - Kentucky AI",
-      "kind": "news",
-      "reviewStatus": "Automated RSS match",
-      "confidence": "medium"
-    },
-    {
       "id": "kyai-3zkmqe",
       "category": "industry",
       "region": "Kentucky",
@@ -671,15 +701,15 @@
       ]
     },
     {
-      "id": "kyai-9r1qha",
+      "id": "kyai-alfa1a",
       "category": "industry",
       "region": "Kentucky",
-      "title": "TeraWulf prices $5.25 billion of secured notes at 10.25% for Anthropic’s Kentucky data center - Blockspace Media",
-      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE1lbFVUdlZuUndIXzlKaDJrN2I3YndMMk5GU1IwcXJ1SzcxMmhtSUpReUZOTTJWVGgtR3N2WjZ2UV90azNDX1IxZjBDNGFQVzhIMlowSHh4WjBqaFd4MzkxTHFpQmNONzB6cGNwa0hCRDZiOTlpSmhJcg?oc=5\" target=\"_blank\"&gt;TeraWulf prices $5.25 billion of secured notes at 10.25% for Anthropic’s Kentucky data center&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Blockspace Media&lt;/font&gt;",
+      "title": "Kentucky Senate Democrats push for $15 minimum wage, protections against data center costs in 2027 - LEX 18 News",
+      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ0Vmb0NnTC00UkRxVjRHeTBFN0Z4UE8yeEdiUmgtdzJneG0wcV94cldWNXZkRHlGb2ZUOV9sbVpKbnZlaUdmZEZjSWk4N0FIdUVvampRa2Fady03enFWNS1LR3MtRmpSdGtDVGthV2hjaXNFX2I1UmtYN1RqNGprQTNYWk9HOWhlU3dCOHZpWDVPdXhla3RkSGg0SzZvVEY1eEdvN0ZOTHE4b01FVkthOVJfWVR4Vnl0ZXFVRVZPTW8yMV9VaWRTdHdyVl9SMWlRY2VMUnM4WVo?oc=5\" target=\"_blank\"&gt;Kentucky Senate Democrats push for $15 minimum wage, protections against data center costs in 2027&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;LEX 18 News&lt;/font&gt;",
       "source": "Google News - Kentucky AI",
       "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22data+center%22)&hl=en-US&gl=US&ceid=US:en",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lbFVUdlZuUndIXzlKaDJrN2I3YndMMk5GU1IwcXJ1SzcxMmhtSUpReUZOTTJWVGgtR3N2WjZ2UV90azNDX1IxZjBDNGFQVzhIMlowSHh4WjBqaFd4MzkxTHFpQmNONzB6cGNwa0hCRDZiOTlpSmhJcg?oc=5",
-      "publishedAt": "2026-12-17T16:36:03.000Z",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQ0Vmb0NnTC00UkRxVjRHeTBFN0Z4UE8yeEdiUmgtdzJneG0wcV94cldWNXZkRHlGb2ZUOV9sbVpKbnZlaUdmZEZjSWk4N0FIdUVvampRa2Fady03enFWNS1LR3MtRmpSdGtDVGthV2hjaXNFX2I1UmtYN1RqNGprQTNYWk9HOWhlU3dCOHZpWDVPdXhla3RkSGg0SzZvVEY1eEdvN0ZOTHE4b01FVkthOVJfWVR4Vnl0ZXFVRVZPTW8yMV9VaWRTdHdyVl9SMWlRY2VMUnM4WVo?oc=5",
+      "publishedAt": "2026-12-17T22:31:14.000Z",
       "lane": "Google News - Kentucky AI",
       "kind": "news",
       "reviewStatus": "Automated RSS match",
@@ -741,21 +771,6 @@
       ]
     },
     {
-      "id": "kyai-ojjv7c",
-      "category": "education",
-      "region": "Louisville",
-      "title": "For some Kentucky students, classroom AI is alienating - Louisville Public Media",
-      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQV1JZNEhiOXFnWGZtaXY4YUtVdU1hcEtxTFRFY2lXNU9QdTJSdjdqVjNCUDZBem9lZ2M0OW9MSjYzQklsWTJUVEIydk4yV19mT0RZN1RTWXE2Q2VSekxOb3ktQWVOWUpKNTJGR2hSY21BaFpWdGhzT1pNSXRVZER6Tk91WUhIcDhWaXFPcVJfUjdSZmlCd3JsYlVHVWk?oc=5\" target=\"_blank\"&gt;For some Kentucky students, classroom AI is alienating&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Louisville Public Media&lt;/font&gt;",
-      "source": "Google News - Kentucky AI",
-      "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22data+center%22)&hl=en-US&gl=US&ceid=US:en",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV1JZNEhiOXFnWGZtaXY4YUtVdU1hcEtxTFRFY2lXNU9QdTJSdjdqVjNCUDZBem9lZ2M0OW9MSjYzQklsWTJUVEIydk4yV19mT0RZN1RTWXE2Q2VSekxOb3ktQWVOWUpKNTJGR2hSY21BaFpWdGhzT1pNSXRVZER6Tk91WUhIcDhWaXFPcVJfUjdSZmlCd3JsYlVHVWk?oc=5",
-      "publishedAt": "2026-12-16T09:00:00.000Z",
-      "lane": "Google News - Kentucky AI",
-      "kind": "news",
-      "reviewStatus": "Automated RSS match",
-      "confidence": "medium"
-    },
-    {
       "id": "kyai-xlopyl",
       "category": "news",
       "region": "Kentucky",
@@ -764,21 +779,6 @@
       "source": "Google News - Kentucky AI",
       "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22data+center%22)&hl=en-US&gl=US&ceid=US:en",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVlpCazZjNVhTZkd2QmR5WUNDMXQ3Z0ZocjVWM2hQQllhdlFPRVpLbERKbGN2a3VLbnhScmpqeks5dHJ2NE1pSUlPVmdRd3cyeWRkSEQ3OEExY0hxelAxTmNZS2tFNXJ6cnc2cDlzSy1CWXlTZG4yZHBRVGphX0FMeFRhd1BSUktPNjZKN0FJOFNJbzBYVTE3cnFwUnJjcXhv?oc=5",
-      "publishedAt": "2026-12-16T08:00:00.000Z",
-      "lane": "Google News - Kentucky AI",
-      "kind": "news",
-      "reviewStatus": "Automated RSS match",
-      "confidence": "medium"
-    },
-    {
-      "id": "kyai-o2kcpi",
-      "category": "industry",
-      "region": "Kentucky",
-      "title": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus - Data Center Dynamics",
-      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjlLc1FtU2F2WXFMZXJJWTZVNlV5d0wzLTZnRWd4TXVqTzFfdld3cVJVVXRxSElYaFkyVnAxazhDYm1fVlcwMFpoZEExMkFGc1llWjlKUFdHTDlqYkpiNk4wTHNpXzltRUdmQ3dlWXY2WnBuaDhZOEloazlCMVRSM2ZHSVh2cVNCWjZVYTRqUVlTUTVYN3N4X2ZIYXRsMFl3TTI5OHk2bmlGY1E0eWs2MXFEZzFmNmhhaDBlZ1RB?oc=5\" target=\"_blank\"&gt;Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Data Center Dynamics&lt;/font&gt;",
-      "source": "Google News - Kentucky AI",
-      "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22data+center%22)&hl=en-US&gl=US&ceid=US:en",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjlLc1FtU2F2WXFMZXJJWTZVNlV5d0wzLTZnRWd4TXVqTzFfdld3cVJVVXRxSElYaFkyVnAxazhDYm1fVlcwMFpoZEExMkFGc1llWjlKUFdHTDlqYkpiNk4wTHNpXzltRUdmQ3dlWXY2WnBuaDhZOEloazlCMVRSM2ZHSVh2cVNCWjZVYTRqUVlTUTVYN3N4X2ZIYXRsMFl3TTI5OHk2bmlGY1E0eWs2MXFEZzFmNmhhaDBlZ1RB?oc=5",
       "publishedAt": "2026-12-16T08:00:00.000Z",
       "lane": "Google News - Kentucky AI",
       "kind": "news",
@@ -921,31 +921,6 @@
       "confidence": "medium"
     },
     {
-      "id": "kyai-2zy7cb",
-      "category": "research",
-      "region": "Eastern Kentucky / Appalachia",
-      "title": "The Ethics of AI-Assisted Clinical Documentation: Benefits, Risks, and the Imperative of Human Involvement",
-      "body": "Research signal connected to Eastern Kentucky University.",
-      "source": "International Journal of Social Work Values and Ethics",
-      "sourceUrl": null,
-      "url": "https://doi.org/10.55521/10-023-104",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "lane": "Kentucky research",
-      "kind": "research",
-      "reviewStatus": "Automated research match",
-      "confidence": "medium",
-      "kentuckyConnection": "Eastern Kentucky University",
-      "people": [
-        "Ann M. Callahan",
-        "David Hage"
-      ],
-      "institutions": [
-        "Eastern Kentucky University",
-        "Florida Gulf Coast University",
-        "Rhode Island College"
-      ]
-    },
-    {
       "id": "kyai-fdy5rw",
       "category": "industry",
       "region": "Kentucky",
@@ -1030,6 +1005,21 @@
       "confidence": "medium"
     },
     {
+      "id": "kyai-p4a6il",
+      "category": "research",
+      "region": "Kentucky",
+      "title": "Kentucky gives preliminary approval for $1B in data center tax incentives - The Courier-Journal",
+      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxPam9KTHlyWDZRd2d4a0xGa1o4MXhnWlN3bVlmdDJkVkdabVlPczVSb3o0QS0xbjVpcmJ2cGF3NlFKcmhlMDB1X1dYV2Y0N3RDTURfQm5xcXJYYUgtSk1LdHFXNWdZR2N0cjUzYWU0bU1FSTRXdy1keEZCVWEzM0phcjBOZFBmYVhiV0t4YUlXU01zVzB2ZHVybzF6NG5oYkZxT2EzRGxOWHFQSW5Eci12eDlvNXctbjYtRDBMUnNpdXNyNDFMTm1tODBuWFJwQ2I0cE9KQ1N3?oc=5\" target=\"_blank\"&gt;Kentucky gives preliminary approval for $1B in data center tax incentives&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;The Courier-Journal&lt;/font&gt;",
+      "source": "Google News - Kentucky AI",
+      "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22data+center%22)&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPam9KTHlyWDZRd2d4a0xGa1o4MXhnWlN3bVlmdDJkVkdabVlPczVSb3o0QS0xbjVpcmJ2cGF3NlFKcmhlMDB1X1dYV2Y0N3RDTURfQm5xcXJYYUgtSk1LdHFXNWdZR2N0cjUzYWU0bU1FSTRXdy1keEZCVWEzM0phcjBOZFBmYVhiV0t4YUlXU01zVzB2ZHVybzF6NG5oYkZxT2EzRGxOWHFQSW5Eci12eDlvNXctbjYtRDBMUnNpdXNyNDFMTm1tODBuWFJwQ2I0cE9KQ1N3?oc=5",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "lane": "Google News - Kentucky AI",
+      "kind": "news",
+      "reviewStatus": "Automated RSS match",
+      "confidence": "medium"
+    },
+    {
       "id": "kyai-fer5e7",
       "category": "workforce",
       "region": "Kentucky",
@@ -1055,6 +1045,21 @@
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ2pUWXAzM2YyclQzQ1ZJT0t2eXRoaUtSTkJldFhEd2ZGSVB5VzhrTEtNdkw0NWdmbVRFLVJVY24tMUd5NVU3a0xBc3ZwYk9SbjFjV080X0kxLXJpdV9zcUpBbmhfOHA5U1RQVFQzcHI4VXcwb1pNTUliNldmZWlsUEpzbENqOC1hU3dZejZBOG9hdWF0Y0RV?oc=5",
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "lane": "Google News - Paducah tech",
+      "kind": "news",
+      "reviewStatus": "Automated RSS match",
+      "confidence": "medium"
+    },
+    {
+      "id": "kyai-lnlkve",
+      "category": "industry",
+      "region": "Kentucky",
+      "title": "Army eyes Bluegrass Army Depot for a potential data center and power plant - Kentucky Lantern",
+      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNOUxUNEdCLTdqcU5qcDZ3cFdyVDU3cUh1VkxQc3V1bVJSTW9DSnpCY2RjVzRvZm54b0YwOVMtalU0MTJvOVRRZzBsM1Jic2tnMFFWRlJMSWxNRlFkemlLckdIRGlKRDl2d0VsMTdrM29uTTJVYTVUQVEyVzdzd21iT0FIeGpSWE9hVFhQam93Y1dKRml3NUo1cTdsWHNxakhhR3lYQVpBODBVbEVGaUdzMVRiZ1A?oc=5\" target=\"_blank\"&gt;Army eyes Bluegrass Army Depot for a potential data center and power plant&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Kentucky Lantern&lt;/font&gt;",
+      "source": "Google News - Kentucky AI",
+      "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22+OR+%22data+center%22)&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOUxUNEdCLTdqcU5qcDZ3cFdyVDU3cUh1VkxQc3V1bVJSTW9DSnpCY2RjVzRvZm54b0YwOVMtalU0MTJvOVRRZzBsM1Jic2tnMFFWRlJMSWxNRlFkemlLckdIRGlKRDl2d0VsMTdrM29uTTJVYTVUQVEyVzdzd21iT0FIeGpSWE9hVFhQam93Y1dKRml3NUo1cTdsWHNxakhhR3lYQVpBODBVbEVGaUdzMVRiZ1A?oc=5",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "lane": "Google News - Kentucky AI",
       "kind": "news",
       "reviewStatus": "Automated RSS match",
       "confidence": "medium"
@@ -1165,6 +1170,21 @@
       "source": "Google News - Louisville AI",
       "sourceUrl": "https://news.google.com/rss/search?q=Louisville+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22)&hl=en-US&gl=US&ceid=US:en",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbU5HMmxpd1FqbUZocXk2bFdFTExOS1Z0bjNQYTF4SEdjbmdYdUJkaF9kV181TUI2cXc1Z2RIN3RRVGNodFpVaTlzSXQ3MVlnU3otc2Q1RkhWNkt2d20tQ2N6QTBHTTBrUDlZaDRrNmRURzNPaEpIRmxIM1Y4Vnp0ZlAzeThWSXBIZFdRV1hWUkZSekZrOG01VWMxSWRzT1RV?oc=5",
+      "publishedAt": "2026-11-24T08:00:00.000Z",
+      "lane": "Google News - Louisville AI",
+      "kind": "news",
+      "reviewStatus": "Automated RSS match",
+      "confidence": "medium"
+    },
+    {
+      "id": "kyai-s2mwwr",
+      "category": "policy",
+      "region": "Louisville",
+      "title": "Louisville Public Media sets limits on AI: no machine-written news or AI-generated music - Tomorrow's Publisher",
+      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0x1NE14V3Z0WFlTcnhqQUIwQ25Lc2s5M0R1SVJoU1hMUGZfVTFDbGJTYldxOVFPckcyTUU3Tk1idlJPcC1jMmJGRVJWV2VubEh1N0pEZXRHcDJoaDBKeEVpMDhIOXpmZVljRnFUZERBRUwzanJWNHgzOWVxUm5Tc2NsRXN1RURkNTZLcjlCbF9tVmFXbk0zNGFtNFZDWVhlU1FIdG11dDl4Q0pKLXRKa0JGSENhQWdCMnJvWkhiUEtmWWs5bTM3elIwQUs?oc=5\" target=\"_blank\"&gt;Louisville Public Media sets limits on AI: no machine-written news or AI-generated music&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Tomorrow's Publisher&lt;/font&gt;",
+      "source": "Google News - Louisville AI",
+      "sourceUrl": "https://news.google.com/rss/search?q=Louisville+(AI+OR+%22artificial+intelligence%22+OR+%22machine+learning%22)&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQc0x1NE14V3Z0WFlTcnhqQUIwQ25Lc2s5M0R1SVJoU1hMUGZfVTFDbGJTYldxOVFPckcyTUU3Tk1idlJPcC1jMmJGRVJWV2VubEh1N0pEZXRHcDJoaDBKeEVpMDhIOXpmZVljRnFUZERBRUwzanJWNHgzOWVxUm5Tc2NsRXN1RURkNTZLcjlCbF9tVmFXbk0zNGFtNFZDWVhlU1FIdG11dDl4Q0pKLXRKa0JGSENhQWdCMnJvWkhiUEtmWWs5bTM3elIwQUs?oc=5",
       "publishedAt": "2026-11-24T08:00:00.000Z",
       "lane": "Google News - Louisville AI",
       "kind": "news",
@@ -1350,21 +1370,6 @@
       "confidence": "medium"
     },
     {
-      "id": "kyai-dzchz6",
-      "category": "research",
-      "region": "Western Kentucky",
-      "title": "Hilltoppers Host Jax State For Homecoming On Saturday - Western Kentucky University Athletics",
-      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0JNbjJNZFJVclVLQV9XMTlFOGdmSzNfSnhPYnowS0dSWjRwQUhEN3lFZEdVelNBMUtnNG1rcGgtUl9rQmpjOXVuY2NISkRaTDAwcEh1bll2eTRDdlQ0QnNKSjdzbXFRYng1LVhYTklTWUhVMGhmcFJfLVpuUWpGc2hVVmRkZXB4d3JBR0ltRDhqdkxGcDY3MXp6VVl4TVZvdFE?oc=5\" target=\"_blank\"&gt;Hilltoppers Host Jax State For Homecoming On Saturday&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Western Kentucky University Athletics&lt;/font&gt;",
-      "source": "Google News - Bowling Green tech",
-      "sourceUrl": "https://news.google.com/rss/search?q=%22Bowling+Green%22+Kentucky+(tech+OR+AI+OR+%22data+center%22+OR+startup+OR+WKU)&hl=en-US&gl=US&ceid=US:en",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT0JNbjJNZFJVclVLQV9XMTlFOGdmSzNfSnhPYnowS0dSWjRwQUhEN3lFZEdVelNBMUtnNG1rcGgtUl9rQmpjOXVuY2NISkRaTDAwcEh1bll2eTRDdlQ0QnNKSjdzbXFRYng1LVhYTklTWUhVMGhmcFJfLVpuUWpGc2hVVmRkZXB4d3JBR0ltRDhqdkxGcDY3MXp6VVl4TVZvdFE?oc=5",
-      "publishedAt": "2026-11-12T08:00:00.000Z",
-      "lane": "Google News - Bowling Green tech",
-      "kind": "news",
-      "reviewStatus": "Automated RSS match",
-      "confidence": "needs review"
-    },
-    {
       "id": "kyai-oez1hg",
       "category": "news",
       "region": "Northern Kentucky",
@@ -1375,6 +1380,21 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb0NRVGJXdmxOamxCdmcydUs1N3N0LXBqZUFMLWVjYzdXdVljTmdEcE5vc2tqNWxlQVhUOUdVRzJ6b0dKRjR5TmxnYVI5ejJIN1VjYThaUEdkYW1XbWpZVGdOOHlZTDN0SDVwVm9aUERkVktjRWFrUVdXaXhSSzJfY1pQTEdEdFpoRU1wTFAtdGpMbnlrOGtkbVVOa2VSQnpab0lPVEwzbzVJMGZ5WmZNNHRTZUs?oc=5",
       "publishedAt": "2026-11-12T08:00:00.000Z",
       "lane": "Google News - Northern Kentucky tech",
+      "kind": "news",
+      "reviewStatus": "Automated RSS match",
+      "confidence": "medium"
+    },
+    {
+      "id": "kyai-33jw0u",
+      "category": "research",
+      "region": "Lexington",
+      "title": "Why a University of Kentucky administrator sought one of the first religious exemptions from using AI - WKMS",
+      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZEw2NXpETTVNQ2NNRU0weDBHS2NydUZDMlZ1M2xHTGpYbWtmQjUxZzY4Qmw0b0xaclROMFJiZkRSclYxdU42QjBOalhvcUZYQUFOQjQ5LXVXWGZYejNvR2NYa2E1MnZtYkhFelZSMmNaaGZJN19vZF95cUIyek5WbmwzM1lZbGlDcVh2VXRCSE9sRF9tSGZJYjVTbmZ2cGNYaGhzNFR5SHp5eVN0dVF4QUg5M0VvQm9IMnhTY0thNGozLUlUUkItMGo1REtEVDduVl9HR1VybzFLSlE?oc=5\" target=\"_blank\"&gt;Why a University of Kentucky administrator sought one of the first religious exemptions from using AI&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;WKMS&lt;/font&gt;",
+      "source": "Google News - KY schools AI",
+      "sourceUrl": "https://news.google.com/rss/search?q=Kentucky+(school+OR+K-12+OR+education)+(AI+OR+%22artificial+intelligence%22)&hl=en-US&gl=US&ceid=US:en",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZEw2NXpETTVNQ2NNRU0weDBHS2NydUZDMlZ1M2xHTGpYbWtmQjUxZzY4Qmw0b0xaclROMFJiZkRSclYxdU42QjBOalhvcUZYQUFOQjQ5LXVXWGZYejNvR2NYa2E1MnZtYkhFelZSMmNaaGZJN19vZF95cUIyek5WbmwzM1lZbGlDcVh2VXRCSE9sRF9tSGZJYjVTbmZ2cGNYaGhzNFR5SHp5eVN0dVF4QUg5M0VvQm9IMnhTY0thNGozLUlUUkItMGo1REtEVDduVl9HR1VybzFLSlE?oc=5",
+      "publishedAt": "2026-11-12T08:00:00.000Z",
+      "lane": "Google News - KY schools AI",
       "kind": "news",
       "reviewStatus": "Automated RSS match",
       "confidence": "medium"
@@ -1625,36 +1645,6 @@
       "institutions": [
         "University of Louisville"
       ]
-    },
-    {
-      "id": "kyai-odja7u",
-      "category": "industry",
-      "region": "Eastern Kentucky",
-      "title": "In Eastern Kentucky, data centers hold worry, promise as energy bills continue to climb - WEKU",
-      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQRWVnQlpLSWFDQV9iMkhJemhIN1FjMzZ5LVBhQmZhWmtyUFNSZnFOdllxZmpyRmdSLV91Qml0VDk2TVREbXNGRkFkczV4cFVnSFhCdS1GQ05XTkdRc28tcElzWGtjcHhIUEpfeU1xdzZNeUp3XzIzcmh5ZnYwa1RtN2NIaXM5YVpmYkhQZjRkOERoNUl4dmJZWnJ5WEVRRm9GLS1TTmc0SEItVmdjbURVd2lfam5xSmdyVWF0eXRoNF9Pb1F3ZWt2bmRYdUVnczg?oc=5\" target=\"_blank\"&gt;In Eastern Kentucky, data centers hold worry, promise as energy bills continue to climb&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;WEKU&lt;/font&gt;",
-      "source": "Google News - Eastern KY tech",
-      "sourceUrl": "https://news.google.com/rss/search?q=(Pikeville+OR+Ashland+OR+Hazard+OR+Morehead+OR+Appalachia)+Kentucky+(AI+OR+tech+OR+broadband+OR+%22data+center%22)&hl=en-US&gl=US&ceid=US:en",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRWVnQlpLSWFDQV9iMkhJemhIN1FjMzZ5LVBhQmZhWmtyUFNSZnFOdllxZmpyRmdSLV91Qml0VDk2TVREbXNGRkFkczV4cFVnSFhCdS1GQ05XTkdRc28tcElzWGtjcHhIUEpfeU1xdzZNeUp3XzIzcmh5ZnYwa1RtN2NIaXM5YVpmYkhQZjRkOERoNUl4dmJZWnJ5WEVRRm9GLS1TTmc0SEItVmdjbURVd2lfam5xSmdyVWF0eXRoNF9Pb1F3ZWt2bmRYdUVnczg?oc=5",
-      "publishedAt": "2026-11-01T07:00:00.000Z",
-      "lane": "Google News - Eastern KY tech",
-      "kind": "news",
-      "reviewStatus": "Automated RSS match",
-      "confidence": "medium"
-    },
-    {
-      "id": "kyai-airyxd",
-      "category": "research",
-      "region": "Bowling Green",
-      "title": "Men's Hoops Ready for 2026-27 Season Tip-Off Monday Night in Bowling Green - Morehead State University Athletics",
-      "body": "&lt;a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQSnV5TGFtLTZlazJEc0pQUzNUUHFxNDJPbGM1V3hlYnlZSUpTc2Z3VE1TN2h5bWdOS2o4Q3B2RU5ZWmx6ZkFPQ0ZORmlYb2psVHQxcldydVVqMUhNakJKWFJaWTRpZm1IOGpGTXFNSnJUcWo0aktoR1BuM3M0dFdhU2JiMHBBV1JQVlZIcVpkMWlWMXliUDBydXBfWVZ0RHBQQm9QZkRkczR3S21FZTgyZm5fZnM4aktjZmNxRlhlWjRBX2Y3TktHSV9FWQ?oc=5\" target=\"_blank\"&gt;Men's Hoops Ready for 2026-27 Season Tip-Off Monday Night in Bowling Green&lt;/a&gt;&amp;nbsp;&amp;nbsp;&lt;font color=\"#6f6f6f\"&gt;Morehead State University Athletics&lt;/font&gt;",
-      "source": "Google News - Bowling Green tech",
-      "sourceUrl": "https://news.google.com/rss/search?q=%22Bowling+Green%22+Kentucky+(tech+OR+AI+OR+%22data+center%22+OR+startup+OR+WKU)&hl=en-US&gl=US&ceid=US:en",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSnV5TGFtLTZlazJEc0pQUzNUUHFxNDJPbGM1V3hlYnlZSUpTc2Z3VE1TN2h5bWdOS2o4Q3B2RU5ZWmx6ZkFPQ0ZORmlYb2psVHQxcldydVVqMUhNakJKWFJaWTRpZm1IOGpGTXFNSnJUcWo0aktoR1BuM3M0dFdhU2JiMHBBV1JQVlZIcVpkMWlWMXliUDBydXBfWVZ0RHBQQm9QZkRkczR3S21FZTgyZm5fZnM4aktjZmNxRlhlWjRBX2Y3TktHSV9FWQ?oc=5",
-      "publishedAt": "2026-11-01T07:00:00.000Z",
-      "lane": "Google News - Bowling Green tech",
-      "kind": "news",
-      "reviewStatus": "Automated RSS match",
-      "confidence": "needs review"
     }
   ],
   "watchlist": [
